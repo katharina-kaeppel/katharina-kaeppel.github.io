@@ -20,7 +20,7 @@ Research
 
 ### Working Papers
 
-[The Causal Impact of Children? Rethinking The Identification and Estimation of Child Penalties](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5937081)
+[The Causal Impact of Children? Rethinking The Identification and Estimation of Child Penalties](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5937081) (NEW DRAFT!)
 _Best PhD Paper Award, ESPE 2026_
 
 ### Selected Work in Progress
