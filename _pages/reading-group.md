@@ -58,14 +58,14 @@ author_profile: false
   Every three weeks, we meet to discuss a key paper in the gender economics literature.
   Everyone is encouraged to read the paper beforehand so we can have an in-depth discussion.
   Each session starts with a short summary, so you are welcome to join even if you could not read it this time.
-  <span class="rg-org">Organized by <a href="https://www.parisschoolofeconomics.eu/en/persons/sneha-subramanian/">Sneha Subramanian</a> and Katharina Kaeppel · Running since February 2026</span>
+  <span class="rg-org">Organized by <a href="https://www.parisschoolofeconomics.eu/en/persons/sneha-subramanian/">Sneha Subramanian</a> (<a href="mailto:sneha.subramanian@psemail.eu?subject=Gender%20Economics%20Reading%20Group">sneha.subramanian@psemail.eu</a>) and Katharina Kaeppel (<a href="mailto:katharina.kaeppel@psemail.eu?subject=Gender%20Economics%20Reading%20Group">katharina.kaeppel@psemail.eu</a>) · Running since February 2026</span>
 </p>
 
 <div class="rg-facts">
   <div class="rg-fact"><span class="rg-label">When</span>Every three weeks<br>14:00–15:30</div>
   <div class="rg-fact"><span class="rg-label">Where</span>Paris School of Economics<br>Room R5-10</div>
   <div class="rg-fact"><span class="rg-label">Who</span>PhD students (visitors included) and faculty</div>
-  <div class="rg-fact"><span class="rg-label">Join</span>To join the mailing list, suggest a paper, or present, email<br><a href="mailto:katharina.kaeppel@psemail.eu?subject=Gender%20Economics%20Reading%20Group">katharina.kaeppel<wbr>@psemail.eu</a> or<br><a href="mailto:sneha.subramanian@psemail.eu?subject=Gender%20Economics%20Reading%20Group">sneha.subramanian<wbr>@psemail.eu</a></div>
+  <div class="rg-fact"><span class="rg-label">Join</span>Email us to join the mailing list, suggest a paper, or present</div>
 </div>
 
 <h2>Next session</h2>
