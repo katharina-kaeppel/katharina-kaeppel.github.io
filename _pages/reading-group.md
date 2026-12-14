@@ -74,7 +74,7 @@ author_profile: false
   <div class="rg-date"><span class="rg-day">14</span><span class="rg-mon">Jan 2027</span></div>
   <div>
     <span class="rg-kicker">Thursday · 14:00–15:30 · R5-10</span>
-    <span class="rg-title">Gender Views: A Mission Impossible for Women and a Restricted Path for Men</span>
+    <a class="rg-title" href="https://www.nber.org/papers/w36124">Gender Views: A Mission Impossible for Women and a Restricted Path for Men</a>
     <span class="rg-authors">
       <a href="https://www.nber.org/people/joshua_dean">Joshua T. Dean</a>,
       <a href="https://www.nber.org/people/christine_exley">Christine L. Exley</a>,
@@ -90,8 +90,9 @@ author_profile: false
 <table>
   <thead><tr><th>Date</th><th>Paper</th></tr></thead>
   <tbody>
-    <tr><td class="rg-when">Thu 14 Jan 2027</td><td>Dean, Exley, Klinowski, Niederle and Sarsons: <em>Gender Views: A Mission Impossible for Women and a Restricted Path for Men</em></td></tr>
-    <tr><td class="rg-when">Mon 1 Feb 2027</td><td class="rg-tba">To be announced: suggestions welcome</td></tr>
+    <tr><td class="rg-when">Thu 14 Jan 2027</td><td>Dean, Exley, Klinowski, Niederle and Sarsons: <a href="https://www.nber.org/papers/w36124"><em>Gender Views: A Mission Impossible for Women and a Restricted Path for Men</em></a></td></tr>
+
+    <tr><td class="rg-when">Mon 1 Feb 2027</td><td>Gallen, Joensen, Johansen and Veramendi: <a href="https://www.iza.org/publications/dp/18529"><em>The Labor Market Returns to Delaying Pregnancy</em></a></td></tr>
     <tr><td class="rg-when">Thu 25 Feb 2027</td><td class="rg-tba">To be announced</td></tr>
     <tr><td class="rg-when">Thu 18 Mar 2027</td><td class="rg-tba">To be announced</td></tr>
     <tr><td class="rg-when">Thu 8 Apr 2027</td><td class="rg-tba">To be announced</td></tr>
