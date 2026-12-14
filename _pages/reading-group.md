@@ -102,7 +102,7 @@ author_profile: false
 
 <div class="rg-buttons">
   <a class="rg-btn rg-primary" href="mailto:katharina.kaeppel@psemail.eu?cc=sneha.subramanian@psemail.eu&amp;subject=Gender%20Economics%20Reading%20Group">Sign up or suggest a paper</a>
-  <a class="rg-btn rg-secondary" href="https://drive.google.com/drive/folders/1iUR9nJzEwkAlAzc8yQMg9v0-0PzocKoO?usp=sharing">Reading folder (Google Drive)</a>
+  <a class="rg-btn rg-secondary" href="https://drive.google.com/drive/folders/14RZmrBBrFVGSYw8Ae7wjul5xohBYvwQM">Reading folder (Google Drive)</a>
 </div>
 <p class="rg-note">The reading folder is restricted: request access through Google Drive and we will approve it.</p>
 
