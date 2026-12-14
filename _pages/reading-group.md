@@ -65,7 +65,7 @@ author_profile: true
   <div class="rg-fact"><span class="rg-label">When</span>Every three weeks<br>14:00–15:30</div>
   <div class="rg-fact"><span class="rg-label">Where</span>Paris School of Economics<br>Room R5-10</div>
   <div class="rg-fact"><span class="rg-label">Who</span>PhD students (visitors included) and faculty</div>
-  <div class="rg-fact"><span class="rg-label">Join</span>To join the mailing list, suggest a paper, or present, email<br><a href="mailto:katharina.kaeppel@psemail.eu?subject=Gender%20Economics%20Reading%20Group">katharina.kaeppel<wbr>@psemail.eu</a></div>
+  <div class="rg-fact"><span class="rg-label">Join</span>To join the mailing list, suggest a paper, or present, email<br><a href="mailto:katharina.kaeppel@psemail.eu?subject=Gender%20Economics%20Reading%20Group">katharina.kaeppel<wbr>@psemail.eu</a> or<br><a href="mailto:sneha.subramanian@psemail.eu?subject=Gender%20Economics%20Reading%20Group">sneha.subramanian<wbr>@psemail.eu</a></div>
 </div>
 
 <h2>Next session</h2>
@@ -100,7 +100,7 @@ author_profile: true
 </table>
 
 <div class="rg-buttons">
-  <a class="rg-btn rg-primary" href="mailto:katharina.kaeppel@psemail.eu?subject=Gender%20Economics%20Reading%20Group">Sign up or suggest a paper</a>
+  <a class="rg-btn rg-primary" href="mailto:katharina.kaeppel@psemail.eu?cc=sneha.subramanian@psemail.eu&amp;subject=Gender%20Economics%20Reading%20Group">Sign up or suggest a paper</a>
   <a class="rg-btn rg-secondary" href="https://drive.google.com/drive/folders/1iUR9nJzEwkAlAzc8yQMg9v0-0PzocKoO?usp=sharing">Reading folder (Google Drive)</a>
 </div>
 <p class="rg-note">The reading folder is restricted: request access through Google Drive and we will approve it.</p>
