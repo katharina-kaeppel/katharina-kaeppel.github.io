@@ -1,7 +1,7 @@
 ---
 permalink: /reading-group/
 title: "Gender Economics Reading Group"
-author_profile: true
+author_profile: false
 ---
 
 <!-- ===================================================================
