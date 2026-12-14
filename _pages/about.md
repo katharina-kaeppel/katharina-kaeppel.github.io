@@ -40,3 +40,5 @@ Service
 ======
 
 **Refereeing:** _American Economic Review_, _Journal of Development Economics_
+
+**Organizer:** [Gender Economics Reading Group](/reading-group/), Paris School of Economics, with [Sneha Subramanian](https://www.parisschoolofeconomics.eu/en/persons/sneha-subramanian/) (2026–present)
